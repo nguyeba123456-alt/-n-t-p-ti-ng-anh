@@ -1,0 +1,6 @@
+{
+  "name": "Teacher English Prep",
+  "description": "Chương trình ôn tập và tự đánh giá năng lực tiếng Anh toàn diện dành cho giáo viên chuẩn bị thi khảo sát.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
